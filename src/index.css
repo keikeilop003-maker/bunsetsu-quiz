@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f8fafc;
+  font-family: theme('fontFamily.sans');
+}
+
+@layer components {
+  .nav-pill {
+    @apply flex items-center gap-2 rounded-full px-4 py-2 text-sm font-black text-slate-500 transition hover:bg-slate-100 hover:text-slate-950 sm:text-base;
+  }
+
+  .nav-pill-active {
+    @apply bg-slate-950 text-white hover:bg-slate-950 hover:text-white;
+  }
+
+  .primary-button {
+    @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-lg bg-blue-600 px-5 py-3 text-base font-black text-white shadow-sm transition hover:bg-blue-700 disabled:cursor-not-allowed disabled:bg-slate-300 disabled:text-slate-500;
+  }
+
+  .secondary-button {
+    @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-lg border border-slate-300 bg-white px-5 py-3 text-base font-black text-slate-700 shadow-sm transition hover:bg-slate-50 disabled:cursor-not-allowed disabled:opacity-40;
+  }
+
+  .choice-number {
+    @apply min-h-16 rounded-lg border border-slate-300 bg-white text-3xl font-black text-slate-800 shadow-sm transition hover:border-blue-400 hover:bg-blue-50 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .choice-number-active {
+    @apply border-blue-600 bg-blue-600 text-white hover:bg-blue-600;
+  }
+}
