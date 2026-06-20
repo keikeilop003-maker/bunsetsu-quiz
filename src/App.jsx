@@ -3,18 +3,19 @@ import { BarChart3, ChevronLeft, ChevronRight, ClipboardList, Lock, MonitorUp, R
 import { hasSupabase, supabase } from './supabaseClient';
 
 const ADMIN_PASSWORD = '1121';
+const assetUrl = (path) => `${import.meta.env.BASE_URL}${path.replace(/^\//, '')}`;
 
 const questions = [
-  { id: 'q1', image: '/images/quiz-1.png', group: '前半', prompt: 'この食器の名前は？', type: 'text' },
-  { id: 'q2', image: '/images/quiz-2.png', group: '前半', prompt: 'この食器の名前は？', type: 'text' },
-  { id: 'q3', image: '/images/quiz-3.png', group: '前半', prompt: 'この食器の名前は？', type: 'text' },
-  { id: 'q4', image: '/images/sara.png', group: '後半', prompt: 'この食器の名前は？', type: 'text' },
-  { id: 'q5', image: '/images/nabe.png', group: '後半', prompt: 'この食器の名前は？', type: 'text' },
-  { id: 'q6', image: '/images/chawan.png', group: '後半', prompt: 'この食器の名前は？', type: 'text' },
+  { id: 'q1', image: assetUrl('/images/quiz-1.png'), group: '前半', prompt: 'この食器の名前は？', type: 'text' },
+  { id: 'q2', image: assetUrl('/images/quiz-2.png'), group: '前半', prompt: 'この食器の名前は？', type: 'text' },
+  { id: 'q3', image: assetUrl('/images/quiz-3.png'), group: '前半', prompt: 'この食器の名前は？', type: 'text' },
+  { id: 'q4', image: assetUrl('/images/sara.png'), group: '後半', prompt: 'この食器の名前は？', type: 'text' },
+  { id: 'q5', image: assetUrl('/images/nabe.png'), group: '後半', prompt: 'この食器の名前は？', type: 'text' },
+  { id: 'q6', image: assetUrl('/images/chawan.png'), group: '後半', prompt: 'この食器の名前は？', type: 'text' },
   {
     id: 'q7',
-    image: '/images/rainbow.png',
-    extraImage: '/images/rainbow-colors.webp',
+    image: assetUrl('/images/rainbow.png'),
+    extraImage: assetUrl('/images/rainbow-colors.webp'),
     group: '追加問題',
     prompt: '何色に見えるか？',
     type: 'choice',
